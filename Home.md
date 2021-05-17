@@ -17,22 +17,21 @@ Image, Name               | Demographics                                   |   P
 
 Image, Name               | Demographics                                   |   Psychographics    | Need/Goal
 --------------------------|------------------------------------------------|---------------------|--------------------
-![photo][photo2]  Susanne   | 50, München, Grafikdesignerin, Insgesamt 60.000 EUR/ Jahr, alleinstehend, lebt mit ihrem Hund in einer kleinen Eigentumswohung in München. Sie ist sehr minimalistisch und legt viel Wert auf Nachhaltigkeit. Durch ihren sparsamen Lebensstil hat sie bereits einges an Erspartem auf ihrem Girokonto  | | Sie möchte sicherstellen, dass sie auch im Alter finanziell abgesichert ist. Dabei ist ihr wichtig, dass ihr Geld umweltfreundlich angelegt wird
+![photo][photo2]  Susanne   | 50, München, Grafikdesignerin, Insgesamt 60.000 EUR/ Jahr, alleinstehend, lebt mit ihrem Hund in einer kleinen Eigentumswohung in München.  Durch ihren sparsamen Lebensstil hat sie bereits einges an Erspartem auf ihrem Girokonto  | Sie ist sehr minimalistisch und legt viel Wert auf Nachhaltigkeit. | Sie möchte sicherstellen, dass sie auch im Alter finanziell abgesichert ist. Dabei ist ihr wichtig, dass ihr Geld umweltfreundlich angelegt wird
 
 
 [photo2]:https://images.pexels.com/photos/4936456/pexels-photo-4936456.jpeg?cs=srgb&dl=pexels-cottonbro-4936456.jpg&fm=jpg
 
-# Personas und Stories
 
-## Persona
+## Persona 3
 
 
 Image, Name               | Demographics                                   |   Psychographics    | Need/Goal
 --------------------------|------------------------------------------------|---------------------|--------------------
-![photo][photo1] , Tom Tanz  | 19 Jahre alt, studiert Meerespsychologie und hat einen Hiwi-Job, 14.000/ Jahr | durch sein Studium ist Tom sehr mit der Natur verbunden, der Erhalt der Meere steht für ihm absolut an erster Stelle  | Mit seinem Hiwi-Job kann er schon jetzt für sein ALter vorsorgen und gleichzeitig die Meere retten
+![photo][photo3] , Tom Tanz  | 19 Jahre alt, studiert Meerespsychologie und hat einen Hiwi-Job, 14.000/ Jahr | durch sein Studium ist Tom sehr mit der Natur verbunden, der Erhalt der Meere steht für ihm absolut an erster Stelle  | Mit seinem Hiwi-Job kann er schon jetzt für sein ALter vorsorgen und gleichzeitig die Meere retten
 
 
-[photo1]:https://images.pexels.com/photos/2105937/pexels-photo-2105937.jpeg?cs=srgb&dl=pexels-symeon-ekizoglou-2105937.jpg&fm=jpg
+[photo3]:https://images.pexels.com/photos/2105937/pexels-photo-2105937.jpeg?cs=srgb&dl=pexels-symeon-ekizoglou-2105937.jpg&fm=jpg
 
 
 

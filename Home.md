@@ -24,7 +24,7 @@ Image, Name               | Demographics                                   |   P
 
 # Personas und Stories
 
-## Persona
+## Persona 3
 
 
 Image, Name               | Demographics                                   |   Psychographics    | Need/Goal

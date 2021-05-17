@@ -1,6 +1,6 @@
-# Personas und Stories
+# Personas 
 
-## Persona
+## Persona 1
 
 
 Image, Name               | Demographics                                   |   Psychographics    | Need/Goal
@@ -10,22 +10,18 @@ Image, Name               | Demographics                                   |   P
 
 [photo1]:https://images.pexels.com/photos/2253879/pexels-photo-2253879.jpeg?cs=srgb&dl=pexels-emma-bauso-2253879.jpg&fm=jpg
 
-<table>
-<tr>
- <th>Image</th>
- <th>Demographics</th>
- <th>Psychographics</th>
- <th>Need/Goal</th>
-</tr>
-<tr>
-<td>
 
- <img src="https://images.pexels.com/photos/1374545/pexels-photo-1374545.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=350"/>
-</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
+
+## Persona 2
+
+
+Image, Name               | Demographics                                   |   Psychographics    | Need/Goal
+--------------------------|------------------------------------------------|---------------------|--------------------
+![photo][photo2]  Susanne   | 50, München, Grafikdesignerin, Insgesamt 60.000 EUR/ Jahr, alleinstehend, lebt mit ihrem Hund in einer kleinen Eigentumswohung in München. Sie ist sehr minimalistisch und legt viel Wert auf Nachhaltigkeit. Durch ihren sparsamen Lebensstil hat sie bereits einges an Erspartem auf ihrem Girokonto  | | Sie möchte sicherstellen, dass sie auch im Alter finanziell abgesichert ist. Dabei ist ihr wichtig, dass ihr Geld umweltfreundlich angelegt wird
+
+
+[photo2]:https://images.pexels.com/photos/4936456/pexels-photo-4936456.jpeg?cs=srgb&dl=pexels-cottonbro-4936456.jpg&fm=jpg
+
+
 
 

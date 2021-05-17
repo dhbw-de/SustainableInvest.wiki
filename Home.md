@@ -28,7 +28,7 @@ Image, Name               | Demographics                                   |   P
 
 Image, Name               | Demographics                                   |   Psychographics    | Need/Goal
 --------------------------|------------------------------------------------|---------------------|--------------------
-![photo][photo3] , Tom Tanz  | 19 Jahre alt, studiert Meerespsychologie und hat einen Hiwi-Job, 14.000/ Jahr | durch sein Studium ist Tom sehr mit der Natur verbunden, der Erhalt der Meere steht für ihm absolut an erster Stelle  | Mit seinem Hiwi-Job kann er schon jetzt für sein ALter vorsorgen und gleichzeitig die Meere retten
+![photo][photo3] , Tom Tanz  | 19 Jahre alt, studiert Meerespsychologie und hat einen Hiwi-Job, 14.000/ Jahr | durch sein Studium ist Tom sehr mit der Natur verbunden, der Erhalt der Meere steht für ihm absolut an erster Stelle  | Mit seinem Hiwi-Job kann er schon jetzt für sein Alter vorsorgen und gleichzeitig die Meere retten
 
 
 [photo3]:https://images.pexels.com/photos/2105937/pexels-photo-2105937.jpeg?cs=srgb&dl=pexels-symeon-ekizoglou-2105937.jpg&fm=jpg
